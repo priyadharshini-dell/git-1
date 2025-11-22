@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #toggle{
+     width: 20px;
+     height: 20px;
+    }
+
+    #toggle:checked{
+        width: 30px;
+        height:30px;
+        background-color:blue;
+      
+    }
+     .link { background: lightblue;padding:10px 20px;margin:5px; }
+     .enabled { background: green; color: white; }
+     .checked { background: orange; color: white; }
+     .disabled { background: gray; color: white; } 
+    </style>
+</head>
+<body>
+    <input id="toggle" type="checkbox">
+<button class="link">Link</button>
+<button class="enabled">Enabled</button>
+<button class="checked">Checked</button>
+<button class="disabled">Disabled</button>
+</body>
+</html>

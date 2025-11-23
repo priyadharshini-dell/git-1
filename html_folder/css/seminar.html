@@ -1,32 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        #toggle{
-     width: 20px;
-     height: 20px;
-    }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /* priya seminar*/
 
-    #toggle:checked{
-        width: 30px;
-        height:30px;
-        background-color:blue;
-      
+    a:link{
+      color:blueviolet;
+      text-decoration: none;
     }
-     .link { background: lightblue;padding:10px 20px;margin:5px; }
-     .enabled { background: green; color: white; }
-     .checked { background: orange; color: white; }
-     .disabled { background: gray; color: white; } 
+    button:enabled{
+      background-color:brown;
+      padding:10px 20px;
+      border:none;
+      cursor:pointer;
+    }
+    button.r1{
+         background-color:aquamarine;
+         border:none;
+         padding:10px 20px;
+         cursor:not-allowed;
+    }
+    input.r2{
+      width:20px;
+      height:20px;
+      color:rgb(126, 64, 64);
+    }
     </style>
 </head>
 <body>
-    <input id="toggle" type="checkbox">
-<button class="link">Link</button>
-<button class="enabled">Enabled</button>
-<button class="checked">Checked</button>
-<button class="disabled">Disabled</button>
+  <a href="list.html">list</a>
+    <button>Enabled Button</button>
+     <button class="r1">disabled button</button>
+     <input type="checkbox" class="r2">
+    </body>
+  
 </body>
 </html>
